@@ -1,8 +1,4 @@
-http://www.matrix.org/
 
-https://github.com/matrix-org
+https://core.telegram.org/api
 
-https://github.com/matrix-org/matrix-android-sdk
-
-http://matrix.org/docs/api/client-server/
-
+https://core.telegram.org/mtproto
